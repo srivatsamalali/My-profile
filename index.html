@@ -18,7 +18,7 @@
   <meta property="og:description"
     content="Explore the portfolio of Srivatsa Malali: 6+ years architecting enterprise test frameworks, CI/CD pipelines, and zero-defect launch suites." />
   <meta property="og:image" content="images/IMG_2084.jpg" />
-  <meta property="og:url" content="https://srivatsamalali.github.io/" />
+  <meta property="og:url" content="https://srivatsamalali.com/" />
 
   <!-- Favicon (QA Blueprint Reticle Icon) -->
   <link rel="icon"
@@ -37,7 +37,7 @@
       { "@type": "Organization", "name": "Tata Consultancy Services" },
       { "@type": "Organization", "name": "Hexaware Technologies" }
     ],
-    "url": "https://srivatsamalali.github.io/",
+    "url": "https://srivatsamalali.com/",
     "sameAs": [
       "https://www.linkedin.com/in/srivatsamalali",
       "https://play.google.com/store/apps/details?id=com.bhakti.devotional",
@@ -10506,7 +10506,7 @@
                 Live on Google Play
               </span>
             </div>
-            <h3 class="project-title">Bhakti – Divine Music & Devotional Audio</h3>
+            <h3 class="project-title">Bhakti – Divine Music &amp; Devotional Audio</h3>
             <p class="project-desc">Architected and published a production cross-platform spiritual audio application featuring lock-screen audio playback, 5 sacred Indic languages, zero-sign-in instant access, offline caching, and Firebase cloud distribution.</p>
           </div>
           <div class="project-actions">
@@ -10643,7 +10643,6 @@
             <span class="btn-arrow">→</span>
           </button>
         </div>
-      </div>
       </div>
     </div>
   </section>
@@ -12567,7 +12566,7 @@
               <option value="Senior QA Automation Architect">Senior QA Automation Architect</option>
               <option value="Lead SDET / Test Lead">Lead SDET / Test Lead</option>
               <option value="Senior QA Automation Engineer" selected>Senior QA Automation Engineer</option>
-              <option value="FinTech QA & Performance Lead">FinTech QA & Performance Lead</option>
+              <option value="FinTech QA & Performance Lead">FinTech QA &amp; Performance Lead</option>
             </select>
           </div>
 
@@ -12662,7 +12661,7 @@
                   </span>
                   <span style="display:inline-flex; align-items:center; gap:4px;">
                     <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
-                    <span>srivatsamalali.github.io</span>
+                    <span>srivatsamalali.com</span>
                   </span>
                 </div>
                 <div class="exec-card-qr-badge">
@@ -15228,7 +15227,7 @@ public class AutomationTest extends BaseTest {
     @Test(description = "Verify Srivatsa Malali portfolio DOM elements and headers")
     public void testPortfolioPage() {
         // 'driver' is initialized and connected to this page!
-        driver.get("https://srivatsamalali.github.io");
+        driver.get("https://srivatsamalali.com");
 
         // 1. Locate and print the hero heading
         WebElement heroTitle = driver.findElement(By.className("hero-title"));
@@ -15306,7 +15305,7 @@ Feature: Srivatsa Malali Portfolio Verification
     So that I can evaluate his test automation engineering background
 
     Scenario: Verify portfolio brand heading and credentials
-        Given user launches the portfolio page "https://srivatsamalali.github.io"
+        Given user launches the portfolio page "https://srivatsamalali.com"
         When user inspects the hero section heading
         Then the title should contain "Shaping Quality Building Reliability"
         And the navigation should display the "Let's Connect" action button
@@ -16579,11 +16578,11 @@ Feature: Srivatsa Malali Portfolio Verification
               if (qaScanOverlay) qaScanOverlay.style.display = 'none';
               const finalLog = document.createElement('div');
               finalLog.className = 'log-line success';
-              finalLog.innerHTML = `✔ <strong>TEST SUITE PASSED: 9/9 PASSED, 0 FAILURES [${(auditSteps.reduce((a, b) => a + b.time, 0))}ms]</strong>`;
+              finalLog.innerHTML = `✔ <strong>TEST SUITE PASSED: ${auditSteps.length}/${auditSteps.length} PASSED, 0 FAILURES [${(auditSteps.reduce((a, b) => a + b.time, 0))}ms]</strong>`;
               terminalLogs.appendChild(finalLog);
               terminalLogs.scrollTop = terminalLogs.scrollHeight;
               SoundFX.playSuccess();
-              showToast('All 9 Live QA Tests Passed Successfully! (0 Failures)', '🧪');
+              showToast(`All ${auditSteps.length} Live QA Tests Passed Successfully! (0 Failures)`, '🧪');
               isAuditRunning = false;
               if (runLiveAuditBtn) {
                 runLiveAuditBtn.disabled = false;
@@ -18170,6 +18169,9 @@ public void verifyFundTransferApi(PaymentRequest payload) {
         }
       };
 
+      const interviewModalOverlay = document.getElementById('interviewModalOverlay');
+      const closeInterviewModalBtn = document.getElementById('closeInterviewModalBtn');
+
       const openInterviewModal = () => {
         if (!interviewModalOverlay || interviewModalOverlay.classList.contains('active')) return;
         interviewModalOverlay.classList.add('active');
@@ -18495,7 +18497,7 @@ public void verifyFundTransferApi(PaymentRequest payload) {
               `Experience: 6+ Years | Enterprise QA Automation & SDET\n` +
               `Companies: Apple (Retail POS), Citi Bank (Cards & Wealth), Air Canada\n` +
               `Tech Stack: Java, Selenium WebDriver, Cucumber BDD, Rest Assured API, Jenkins CI/CD\n` +
-              `Portfolio: https://srivatsamalali.github.io/\n` +
+              `Portfolio: https://srivatsamalali.com/\n` +
               `Status: Available for immediate hire (Bangalore / Hybrid / Remote)`;
 
             navigator.clipboard.writeText(text).then(() => {
@@ -18698,7 +18700,7 @@ public void verifyFundTransferApi(PaymentRequest payload) {
             ctx.fillStyle = isDark ? '#94a3b8' : '#64748b';
             ctx.font = '500 15px "IBM Plex Mono", monospace';
             ctx.fillText('📍 Bangalore, India · Available Immediately', 80, 670);
-            ctx.fillText('🔗 https://srivatsamalali.github.io/', 730, 670);
+            ctx.fillText('🔗 https://srivatsamalali.com/', 730, 670);
 
             // Download Trigger
             const link = document.createElement('a');
