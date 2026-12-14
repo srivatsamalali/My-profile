@@ -306,6 +306,12 @@
     let activeTheme = getStoredTheme() || 'light';
     applyTheme(activeTheme);
 
+    window.__syncAutoThemeFromWeather = (theme) => {
+      if (getStoredTheme()) return;
+      activeTheme = theme;
+      applyTheme(theme);
+    };
+
     if (themeToggle) {
       themeToggle.addEventListener('click', () => {
         SoundFX.playClick();
@@ -3412,6 +3418,11 @@ Feature: Srivatsa Malali Portfolio Verification
             const themeBtn = document.getElementById('themeToggle');
             if (themeBtn) themeBtn.click();
             showToast('Theme toggled!', '🌓');
+            break;
+          case 'weather-cycle':
+            if (window.__weatherEngine && typeof window.__weatherEngine.cycleMode === 'function') {
+              window.__weatherEngine.cycleMode();
+            }
             break;
           case 'replay-intro':
             const replayBtn = document.getElementById('replayIntroBtn');
